@@ -4,11 +4,11 @@ Welcome to the Snake wiki!
 
         git clone https://github.com/hanan6/Snake
 
-   cd Snake
+        cd Snake
 
-   git remote add upstream https://github.com/hanan6/Snake.git
+        git remote add upstream https://github.com/hanan6/Snake.git
 
-   git fetch upstream
+        git fetch upstream
 
 **Configuration (Linux)**
 
