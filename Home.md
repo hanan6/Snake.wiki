@@ -3,8 +3,11 @@ Welcome to the Snake wiki!
 **Ajouter le repo et rediriger les push sur le repo commun**
 
 git clone https://github.com/hanan6/Snake
+
 cd Snake
+
 git remote add upstream https://github.com/hanan6/Snake.git
+
 git fetch upstream
 
 Configuration (Linux)
