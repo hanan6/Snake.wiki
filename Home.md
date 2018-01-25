@@ -10,7 +10,7 @@ git remote add upstream https://github.com/hanan6/Snake.git
 
 git fetch upstream
 
-Configuration (Linux)
+**Configuration (Linux)**
 
 
 **Quelques étapes de configuration vous seront nécessaire pour pouvoir utiliser Git tranquillement.**
@@ -24,7 +24,7 @@ git config --global color.status auto
 git config --global color.branch auto
 
 
-Les informations diverses
+**Les informations diverses**
 
 
 git config --global user.name "Votre nom/pseudo"
@@ -36,43 +36,49 @@ git config --global credential.helper cache
 git config --global credential.helper 'cache --timeout=3600' #garde le mot de passe en cache 3600s après authentification réussie, c'est plus pratique
 
 
-Utilisation (pour Linux)
+**Utilisation (pour Linux)**
 
 
-En seulement 4 étapes !
+**En seulement 4 étapes !**
 
-1.Mettre à jour le dossier partagé
+  1.Mettre à jour le dossier partagé
 
-cd "Le chemin vers le dossier cloné"
-git pull
+    cd "Le chemin vers le dossier cloné"
 
-Rep tant que "Travail non finit"
+    git pull
 
-2.Faire un changement (travail)
+ Rep tant que "Travail non finit"
 
-3.Commiter le changement, càd mise à jour locale (Dire la mise à jour qu'on a effectué lors de nos dernières actions"
+  2.Faire un changement (travail)
 
-git commit -a
+  3.Commiter le changement, càd mise à jour locale (Dire la mise à jour qu'on a effectué lors de nos dernières actions"
 
-/!\ si un message d'erreur de la forme :
+    git commit -a
 
-Fichiers non suivis:
+**/!\ si un message d'erreur de la forme :**
+
+**Fichiers non suivis:**
+
     nom_fichier_01
+
     nom_fichier_02
+
     nom_dossier/
+
     ...
     
 
-Ajouter les fichiers/dossiers à ajouter sur le repo au commit avec:
 
-git add nom_fichier_ou_dossier
+**Ajouter les fichiers/dossiers à ajouter sur le repo au commit avec:**
 
-si tout les fichiers/dossiers listés sont à ajouter:
+   git add nom_fichier_ou_dossier
 
-git add -A
+   **si tout les fichiers/dossiers listés sont à ajouter:**
+
+     git add -A
 
 Fin rep
 
 4.Pusher votre travail (Mettre à jour le repo)
 
-git push
+  git push
