@@ -71,14 +71,14 @@ Welcome to the Snake wiki!
 
 **Ajouter les fichiers/dossiers à ajouter sur le repo au commit avec:**
 
-   git add nom_fichier_ou_dossier
+         git add nom_fichier_ou_dossier
 
    **si tout les fichiers/dossiers listés sont à ajouter:**
 
-     git add -A
+        git add -A
 
 Fin rep
 
 4.Pusher votre travail (Mettre à jour le repo)
 
-   git push
+       git push
