@@ -2,7 +2,7 @@ Welcome to the Snake wiki!
 
 **Ajouter le repo et rediriger les push sur le repo commun**
 
-   git clone https://github.com/hanan6/Snake
+        git clone https://github.com/hanan6/Snake
 
    cd Snake
 
