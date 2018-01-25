@@ -2,13 +2,13 @@ Welcome to the Snake wiki!
 
 **Ajouter le repo et rediriger les push sur le repo commun**
 
-git clone https://github.com/hanan6/Snake
+   git clone https://github.com/hanan6/Snake
 
-cd Snake
+   cd Snake
 
-git remote add upstream https://github.com/hanan6/Snake.git
+   git remote add upstream https://github.com/hanan6/Snake.git
 
-git fetch upstream
+   git fetch upstream
 
 **Configuration (Linux)**
 
@@ -17,23 +17,24 @@ git fetch upstream
 **Les couleurs :**
 
 
-git config --global color.diff auto
+   git config --global color.diff auto
 
-git config --global color.status auto
+   git config --global color.status auto
 
-git config --global color.branch auto
+   git config --global color.branch auto
 
 
 **Les informations diverses**
 
 
-git config --global user.name "Votre nom/pseudo"
+   git config --global user.name "Votre nom/pseudo"
 
-git config --global user.email "Votre e-mail utilisé pour vous inscrire sur github"
+   git config --global user.email "Votre e-mail utilisé pour vous inscrire sur github"
 
-git config --global credential.helper cache
+   git config --global credential.helper cache
 
-git config --global credential.helper 'cache --timeout=3600' #garde le mot de passe en cache 3600s après authentification réussie, c'est plus pratique
+   git config --global credential.helper 'cache --timeout=3600' #garde le mot de passe en cache 3600s après  
+   authentification réussie, c'est plus pratique
 
 
 **Utilisation (pour Linux)**
